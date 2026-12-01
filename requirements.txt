@@ -1,0 +1,15 @@
+streamlit>=1.40,<2
+langchain-core>=0.3.76,<1
+langchain-community==0.3.27
+langchain-text-splitters==0.3.11
+langchain-google-genai==2.1.12
+langchain-chroma==0.2.6
+chromadb>=1.0.20,<2
+sentence-transformers>=3,<6
+PyMuPDF
+python-docx
+openpyxl
+python-pptx
+pytesseract
+Pillow
+pandas

@@ -1,6 +1,14 @@
 # NoteVerse AI
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://noteverse-ai.streamlit.app/)
+
 A personalized AI study assistant using Retrieval-Augmented Generation (RAG) and large language models.
+
+## 🚀 Live Demo
+
+Try the deployed application on Streamlit Community Cloud.
+
+**[Launch NoteVerse AI](https://noteverse-ai.streamlit.app/)**
 
 ## Features
 

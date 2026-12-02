@@ -14,10 +14,17 @@ import re
 
 st.set_page_config(page_title="NoteVerse AI", layout="wide")
 
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
-if not GEMINI_API_KEY:
-    st.error("Configure GEMINI_API_KEY in Streamlit Secrets or your environment.")
+try:
+    GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
+except (KeyError, FileNotFoundError):
+    GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+
+if not GEMINI_API_KEY or not GEMINI_API_KEY.strip():
+    st.error("Gemini API key is not configured. Please contact the app administrator.")
     st.stop()
+
+GEMINI_API_KEY = GEMINI_API_KEY.strip()
+os.environ["GOOGLE_API_KEY"] = GEMINI_API_KEY
 
 BASE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "app_data")
 USERS_DIR = os.path.join(BASE_DIR, "users")

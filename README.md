@@ -2,6 +2,8 @@
 
 A personalized AI study assistant using Retrieval-Augmented Generation (RAG) and large language models.
 
+**Live Demo:** [NoteVerse AI · Streamlit](https://noteverse-ai.streamlit.app/)
+
 ## Features
 
 - Document-grounded chat with source names, summaries and flashcards
